@@ -10,4 +10,3 @@
 | [6. Testing-Strategie](https://github.com/Dxme98/TaskTrackr/wiki/6.-Testing-Strategie) | Unit- & Integrationstests mit Testcontainers |
 | [7. OpenAPI & Dokumentation](https://github.com/Dxme98/TaskTrackr/wiki/7.-OpenAPI-&-Dokumentation) | Swagger-UI und API-Design |
 | [8. Verwendung von AI](https://github.com/Dxme98/TaskTrackr/wiki/8.-Verwendung-von-AI) | KI-Einsatz im Entwicklungsprozess |
-| [9. CI/CD-Pipeline](https://github.com/Dxme98/TaskTrackr/wiki/9.-CI-CD-Pipeline) | GitHub Actions und Deployment-Workflow |
