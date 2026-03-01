@@ -1,4 +1,4 @@
-### 🗺️ Navigation durch diese Dokumentation
+### Navigation durch diese Dokumentation
 
 | Seite | Inhalt |
 | :--- | :--- |
